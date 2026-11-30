@@ -1,0 +1,15 @@
+{
+  "name": "battle-privs-online",
+  "version": "1.0.0",
+  "description": "Servidor multiplayer em tempo real do BATTLE PRIVS (WebSocket)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
